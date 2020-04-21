@@ -1,10 +1,10 @@
 # Local Setting
-## H2
+## # H2
 - http://localhost:8080/h2-console/
 - JDBC URL `jdbc:h2:mem://localhost/sidedish_db`
 
 # Server Setting 
-## mysql 
+## # mysql 
 - https://github.com/Hyune-c/TIL/blob/master/BackEnd/Setup/Mysql.md
 - User `sidedish08`
 - JDBC URL `jdbc:mysql://13.125.127.249:3306/sidedish_db`
