@@ -7,3 +7,6 @@ ssh -i "aws_sidedish-08.pem" ubuntu@13.125.127.249
 /home/ubuntu
 > ./deploy.sh {branch_name}
 ```
+
+## Swagger 주소
+http://13.125.127.249:8080/swagger-ui.html#/Dev
