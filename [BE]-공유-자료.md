@@ -1,18 +1,23 @@
-## Server Setting 
-### mysql 
-- https://github.com/Hyune-c/TIL/blob/master/BackEnd/Setup/Mysql.md
-- User : sidedish08
-- Url : jdbc:mysql://13.125.127.249:3306/sidedish_db
+# Local Setting
+## H2
+- http://localhost:8080/h2-console/
+- JDBC URL `jdbc:h2:mem://localhost/sidedish_db`
 
-## Connect Server
+# Server Setting 
+## mysql 
+- https://github.com/Hyune-c/TIL/blob/master/BackEnd/Setup/Mysql.md
+- User `sidedish08`
+- JDBC URL `jdbc:mysql://13.125.127.249:3306/sidedish_db`
+
+# Connect Server
 ssh -i "aws_sidedish-08.pem" ubuntu@13.125.127.249
 
-## Deploy
+# Deploy
 ```
 > pwd
 /home/ubuntu
 > ./deploy.sh {branch_name}
 ```
 
-## Swagger
+# Swagger
 http://13.125.127.249:8080/swagger-ui.html#
