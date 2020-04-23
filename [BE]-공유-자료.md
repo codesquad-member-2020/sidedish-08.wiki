@@ -13,6 +13,9 @@
 ssh -i "aws_sidedish-08.pem" ubuntu@13.125.127.249
 
 # Deploy
+
+https://github.com/Hyune-c/TIL/blob/master/BackEnd/Deploy%20Script.md
+
 ```
 > pwd
 /home/ubuntu
