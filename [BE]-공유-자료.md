@@ -24,4 +24,4 @@ https://github.com/Hyune-c/TIL/blob/master/BackEnd/Setup/WAS.md
 ```
 
 # Swagger
-http://13.125.127.249:8080/swagger-ui.html#
+http://13.125.127.249:8080/sidedish08/swagger-ui.html#/
